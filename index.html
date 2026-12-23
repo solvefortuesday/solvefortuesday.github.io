@@ -290,12 +290,14 @@
 <script src="assets/posts.js"></script>
 <script>
   /* ===== ONE SETTING: paste your Substack address here once it exists ===== */
-  const SUBSTACK = "https://YOUR-PUBLICATION.substack.com";
+  const SUBSTACK = "https://solvefortuesday.substack.com";
   /* ======================================================================= */
   const CATS = {movement:["Movement","Living in a hotel","on-the-road"],mind:["Mind","Meetings ate my life","back-to-back"],fuel:["Fuel","Chained to a desk","desk-all-day"],recovery:["Recovery","Running on no sleep","no-sleep"],habit:["Habit","Total dumpster fire","chaos"]};
   const POS = {movement:"center 20%",mind:"center 25%",fuel:"center 30%",recovery:"center 30%",habit:"center 15%"};
   const esc = t => t.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-  const postUrl = slug => SUBSTACK + "/p/" + slug;
+  const TODAY = new Date().toLocaleDateString("en-CA",{timeZone:"America/Chicago"});
+  // Before a post's Tuesday, send readers to subscribe instead of a page that doesn't exist yet.
+  const postUrl = (slug, tue) => (tue && tue > TODAY) ? SUBSTACK + "/subscribe?utm_source=website&utm_medium=card" : SUBSTACK + "/p/" + slug;
 
   // Show the latest week whose Tuesday has arrived (Chicago time). Before launch, week 1.
   (function renderWeek(){
@@ -307,11 +309,11 @@
     const num = String(tuesdays.indexOf(wk)+1).padStart(3,"0");
     document.getElementById("weekMeta").innerHTML = "WEEK "+num+" &middot; <b>"+week.length+" SOLVES</b><br>updated every tuesday";
     document.getElementById("weekCards").innerHTML = week.map(p=>{ const c=CATS[p.cat];
-      return '<article class="card" data-key="'+c[2]+'"><a class="card-link" href="'+postUrl(p.slug)+'" aria-label="Read '+esc(p.title)+'"></a>'+
+      return '<article class="card" data-key="'+c[2]+'"><a class="card-link" href="'+postUrl(p.slug,p.tue)+'" aria-label="Read '+esc(p.title)+'"></a>'+
         '<div class="card-photo"><img src="assets/img/'+p.cat+'.jpg" alt="" loading="lazy" style="object-position:'+POS[p.cat]+'"><span class="code">'+p.code+'</span><span class="doit">'+esc(p.doit)+'</span></div>'+
         '<div class="card-body"><div class="card-cat">'+c[0]+' &middot; '+c[1]+'</div><div class="card-title">'+esc(p.title)+'</div><div class="card-dek">'+esc(p.dek)+'</div></div></article>'; }).join("");
   })();
-  document.querySelectorAll(".card-link[data-slug]").forEach(a=>a.href=postUrl(a.dataset.slug));
+  document.querySelectorAll(".card-link[data-slug]").forEach(a=>a.href=postUrl(a.dataset.slug,"2027-01-05"));
   document.querySelectorAll(".archive-link").forEach(a=>{ a.href = SUBSTACK + "/archive"; });
 
   // Excuse chips
