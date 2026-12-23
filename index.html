@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solve for Tuesday</title>
+<meta name="description" content="One solve a week. No cheerleading. No &ldquo;you got this.&rdquo; Just the move.">
+<meta name="theme-color" content="#16160f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Solve for Tuesday">
+<meta property="og:description" content="You already bought the motivation. It&rsquo;s a coat rack now. One move a week.">
+<meta property="og:image" content="assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f3f0e6;
+    --paper-2:#ebe7d8;
+    --ink:#16160f;
+    --ink-soft:#2a2920;
+    --blood:#a51d12;
+    --ash:#8a877c;
+    --ash-line:#cdc9bb;
+    --grotesk:'Big Shoulders Display', sans-serif;
+    --serif:'Fraunces', serif;
+    --mono:'JetBrains Mono', monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--paper);color:var(--ink);font-family:var(--serif);-webkit-font-smoothing:antialiased;line-height:1.5;overflow-x:hidden;position:relative;padding-bottom:36px;}
+  @media(max-width:680px){body{padding-bottom:32px;}}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9998;opacity:.05;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");}
+  ::selection{background:var(--blood);color:var(--paper);}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 32px;}
+
+  /* HEADER */
+  header{position:sticky;top:0;z-index:1000;background:rgba(243,240,230,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--ink);}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;}
+  .mark{position:relative;display:inline-block;text-decoration:none;}
+  .mark .pill{position:absolute;top:-7px;right:14px;z-index:3;background:var(--ink);color:var(--paper);font-family:var(--mono);font-weight:700;font-size:8px;letter-spacing:.12em;padding:2px 7px;border-radius:9px;}
+  .mark .card{background:var(--ink);color:var(--paper);padding:8px 14px 7px;clip-path:polygon(0 7px,52% 7px,60% 0,100% 0,100% 100%,0 100%);}
+  .mark .sv{font-family:var(--grotesk);font-weight:900;font-size:22px;line-height:.8;letter-spacing:-.02em;display:block;}
+  .mark .ft{font-family:var(--mono);font-size:6.5px;letter-spacing:.24em;text-transform:uppercase;margin-top:3px;color:var(--ash-line);display:block;}
+  header nav{display:flex;gap:26px;align-items:center;}
+  header nav a{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none;transition:color .2s;}
+  header nav a:hover{color:var(--blood);}
+  header .join{background:var(--ink);color:var(--paper);padding:8px 16px;border-radius:2px;font-weight:600;}
+  header .join:hover{background:var(--blood);color:var(--paper);}
+  @media(max-width:680px){header nav a:not(.join){display:none;}}
+
+  /* HERO */
+  .hero{display:grid;grid-template-columns:1.18fr .82fr;min-height:calc(100vh - 62px);border-bottom:2px solid var(--ink);}
+  .hero-left{padding:64px 48px 48px;display:flex;flex-direction:column;justify-content:space-between;position:relative;}
+  .hero-left .toplabels{display:flex;gap:18px;align-items:baseline;font-family:var(--mono);font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);flex-wrap:wrap;line-height:1.4;}
+  .hero-left .toplabels b{color:var(--blood);font-weight:700;font-size:11px;letter-spacing:.18em;}
+  .wordmark{font-family:var(--grotesk);font-weight:900;font-size:clamp(80px,13vw,184px);line-height:.78;letter-spacing:-.035em;text-transform:lowercase;}
+  .wordmark .for{display:block;font-family:var(--mono);font-weight:500;font-size:clamp(14px,1.6vw,20px);letter-spacing:.42em;text-transform:uppercase;color:var(--blood);margin:14px 0 0 6px;}
+  .statement{font-family:var(--serif);font-weight:400;font-size:clamp(18px,2vw,23px);line-height:1.5;max-width:440px;margin-top:30px;color:var(--ink-soft);}
+  .statement b{font-weight:600;color:var(--ink);}
+  .hero-foot{font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:var(--ash);display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;}
+  .scrolldown{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:inherit;}
+  .scrolldown .arr{width:26px;height:26px;border:1px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;animation:bob 2s ease-in-out infinite;}
+  @keyframes bob{0%,100%{transform:translateY(0);}50%{transform:translateY(4px);}}
+
+  .hero-right{position:relative;background:#0f0f0a;overflow:hidden;}
+  .hero-right img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:grayscale(1) contrast(1.04);}
+  .hero-right .scrim{position:absolute;inset:0;background:linear-gradient(110deg,rgba(22,22,15,.35),rgba(22,22,15,0) 40%);}
+  .hero-right .ml{position:absolute;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:rgba(243,240,230,.8);z-index:4;text-shadow:0 1px 6px rgba(0,0,0,.6);}
+  .hero-right .ml.a{top:16%;right:8%;}
+  .hero-right .ml.b{top:22%;right:20%;}
+  .hero-right .ml.c{bottom:30%;left:8%;color:#ff6b5e;font-weight:700;}
+  .hero-right .pwr{position:absolute;bottom:22px;right:24px;z-index:4;font-family:var(--mono);font-size:9px;letter-spacing:.18em;border:1px solid rgba(243,240,230,.5);border-radius:11px;padding:4px 10px;color:rgba(243,240,230,.8);text-transform:uppercase;}
+  @media(max-width:880px){.hero{grid-template-columns:1fr;}.hero-right{min-height:58vh;order:2;border-top:2px solid var(--ink);}.hero-left{order:1;gap:36px;padding:46px 32px;}}
+
+  /* SIGNAL */
+  .signal{background:var(--ink);color:var(--paper);padding:46px 0;border-bottom:2px solid var(--ink);}
+  .signal .q{font-family:var(--grotesk);font-weight:800;font-size:clamp(26px,4vw,46px);text-transform:uppercase;letter-spacing:-.01em;line-height:.95;}
+  .signal .sub{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ff6b5e;margin-top:10px;}
+  .chips{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 22px;}
+  .chip{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:11px 18px;border:1px solid rgba(243,240,230,.4);border-radius:3px;background:transparent;color:var(--paper);cursor:pointer;transition:all .18s;}
+  .chip:hover{border-color:var(--paper);}
+  .chip.sel{background:var(--blood);border-color:var(--blood);color:var(--paper);}
+  .emailrow{display:flex;max-width:520px;border:1px solid var(--paper);border-radius:3px;overflow:hidden;}
+  .emailrow input{flex:1;background:transparent;border:none;outline:none;color:var(--paper);font-family:var(--mono);font-size:14px;padding:14px 16px;}
+  .emailrow input::placeholder{color:rgba(243,240,230,.45);}
+  .emailrow button{background:var(--paper);color:var(--ink);border:none;font-family:var(--grotesk);font-weight:900;font-size:16px;text-transform:uppercase;letter-spacing:.04em;padding:0 26px;cursor:pointer;transition:background .18s;}
+  .emailrow button:hover{background:var(--blood);color:var(--paper);}
+  .signal .micro{font-family:var(--mono);font-size:10px;color:rgba(243,240,230,.45);margin-top:14px;letter-spacing:.06em;}
+  .signal .done{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--paper);}
+
+  /* SOLVES */
+  .solves{padding:70px 0;}
+  .sect-head{display:flex;align-items:flex-end;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:16px;margin-bottom:32px;gap:20px;flex-wrap:wrap;}
+  .sect-head h2{font-family:var(--grotesk);font-weight:900;font-size:clamp(32px,5vw,58px);text-transform:uppercase;letter-spacing:-.02em;line-height:.85;}
+  .sect-head .meta{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);text-align:right;}
+  .sect-head .meta b{color:var(--blood);}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--ink);border:2px solid var(--ink);}
+  .card{background:var(--paper);position:relative;display:flex;flex-direction:column;cursor:pointer;transition:background .2s;}
+  .card:hover{background:var(--paper-2);}
+  .card:hover .card-photo img{transform:scale(1.04);}
+  .card-photo{aspect-ratio:4/3;position:relative;overflow:hidden;background:var(--ink);}
+  .card-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.01);transition:transform .5s cubic-bezier(.2,.7,.2,1);}
+  .card-photo .code{position:absolute;top:10px;left:10px;z-index:2;font-family:var(--mono);font-size:10px;letter-spacing:.1em;background:var(--ink);color:var(--paper);padding:3px 8px;border-radius:2px;}
+  .card-photo .doit{position:absolute;bottom:10px;right:10px;z-index:2;font-family:var(--grotesk);font-weight:900;font-size:14px;letter-spacing:.02em;background:var(--blood);color:var(--paper);padding:4px 10px;border-radius:2px;text-transform:uppercase;}
+  .card-body{padding:18px 18px 22px;flex:1;display:flex;flex-direction:column;}
+  .card-cat{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--blood);margin-bottom:8px;}
+  .card-title{font-family:var(--grotesk);font-weight:800;font-size:24px;line-height:.96;text-transform:uppercase;letter-spacing:-.01em;margin-bottom:8px;}
+  .card-dek{font-family:var(--serif);font-weight:400;font-size:14px;color:var(--ink-soft);line-height:1.45;margin-top:auto;}
+  @media(max-width:880px){.grid{grid-template-columns:1fr 1fr;}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr;}}
+
+  /* MISSION */
+  .mission{background:var(--ink);color:var(--paper);padding:90px 0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);position:relative;overflow:hidden;}
+  .mission .ml-bg{position:absolute;inset:0;pointer-events:none;}
+  .mission .ml-bg span{position:absolute;font-family:var(--mono);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:rgba(243,240,230,.08);}
+  .mission .label{font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#ff6b5e;margin-bottom:24px;}
+  .mission h2{font-family:var(--grotesk);font-weight:900;font-size:clamp(34px,6vw,76px);line-height:.9;letter-spacing:-.02em;max-width:14ch;margin-bottom:30px;}
+  .mission .body{font-family:var(--serif);font-weight:400;font-size:clamp(17px,2vw,21px);line-height:1.6;max-width:600px;color:rgba(243,240,230,.85);}
+  .mission .body p{margin-bottom:16px;}
+  .mission .body .why{color:var(--paper);border-left:2px solid var(--blood);padding-left:18px;margin-top:28px;}
+
+  /* CLOSER */
+  .closer{padding:90px 0 70px;text-align:center;}
+  .closer .big{font-family:var(--grotesk);font-weight:900;font-size:clamp(44px,9vw,128px);line-height:.82;text-transform:uppercase;letter-spacing:-.03em;}
+  .closer .big .red{color:var(--blood);}
+  .closer .sub{font-family:var(--serif);font-weight:400;font-size:clamp(18px,2vw,22px);color:var(--ink-soft);margin:22px auto 34px;max-width:440px;}
+  .closer .emailrow{margin:0 auto;border-color:var(--ink);}
+  .closer .emailrow input{color:var(--ink);}
+  .closer .emailrow input::placeholder{color:var(--ash);}
+  .closer .emailrow button{background:var(--ink);color:var(--paper);}
+  .closer .emailrow button:hover{background:var(--blood);}
+
+  footer{border-top:2px solid var(--ink);padding:40px 0;}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;}
+  footer .fmono{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ash);}
+  footer .fmono b{color:var(--blood);}
+
+  /* IMAGE FALLBACK — in-brand degradation if an Unsplash ID rots, never a gray void */
+  .imgfail{position:absolute;inset:0;background:var(--ink);display:flex;align-items:flex-end;padding:14px;}
+  .imgfail::before{content:attr(data-label);font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--blood);border-left:2px solid var(--blood);padding-left:8px;line-height:1.3;}
+
+  .reveal{opacity:0;transform:translateY(16px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards;}
+  @keyframes rise{to{opacity:1;transform:translateY(0);}}
+  .d1{animation-delay:.05s;}.d2{animation-delay:.16s;}.d3{animation-delay:.28s;}.d4{animation-delay:.4s;}
+
+  /* ============ DOESN'T WORK TICKER — sitewide satire bar ============ */
+  .ticker{position:fixed;left:0;right:0;bottom:0;height:36px;background:var(--ink);color:var(--paper);display:flex;align-items:center;overflow:hidden;z-index:9999;border-top:1px solid rgba(243,240,230,.12);font-family:var(--mono);}
+  .ticker-tag{flex:0 0 auto;background:var(--blood);color:var(--paper);height:100%;display:flex;align-items:center;padding:0 14px;font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;white-space:nowrap;position:relative;z-index:2;box-shadow:4px 0 12px rgba(22,22,15,.6);}
+  .ticker-tag::after{content:"";position:absolute;right:-8px;top:0;bottom:0;width:8px;background:linear-gradient(90deg,var(--blood),transparent);}
+  .ticker-track-wrap{flex:1 1 auto;overflow:hidden;position:relative;mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 48px),transparent 100%);-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24px,#000 calc(100% - 48px),transparent 100%);}
+  .ticker-track{display:inline-flex;align-items:center;height:36px;white-space:nowrap;animation:tickerScroll 90s linear infinite;will-change:transform;}
+  .ticker:hover .ticker-track{animation-play-state:paused;}
+  .ticker-item{display:inline-block;padding:0 22px;font-size:12px;letter-spacing:.04em;color:rgba(243,240,230,.88);}
+  .ticker-item + .ticker-item{border-left:1px solid rgba(243,240,230,.14);}
+  @keyframes tickerScroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+  @media(max-width:680px){.ticker{height:32px;}.ticker-track{height:32px;}.ticker-tag{font-size:9px;letter-spacing:.18em;padding:0 10px;}.ticker-item{font-size:11px;padding:0 16px;}}
+  @media(prefers-reduced-motion:reduce){.ticker-track{animation:none;}.ticker-track-wrap{overflow:auto;}}
+  .card-link{position:absolute;inset:0;z-index:4;}
+  .card-link:focus-visible{outline:3px solid var(--blood);outline-offset:-3px;}
+  footer .legal{display:flex;gap:18px;}
+  footer .legal a{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ash);text-decoration:none;}
+  footer .legal a:hover{color:var(--blood);}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="wrap">
+    <span class="mark-spacer"></span>
+    <nav>
+      <a href="#solves">This Week</a>
+      <a href="#mission">What Is This</a>
+      <a href="#" class="archive-link">Archive</a>
+      <a href="#join" class="join">Join</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-left">
+    <div class="toplabels reveal d1">
+      <span><b>SFT&mdash;001</b></span>
+      <span>There&rsquo;s laundry on your Peloton.</span>
+      <span>We know. It&rsquo;s fine.</span>
+    </div>
+    <div class="hero-mid">
+      <h1 class="wordmark reveal d2">solve<span class="for">for tuesday</span></h1>
+      <p class="statement reveal d3">You already bought the motivation. It&rsquo;s a coat rack now. You&rsquo;re not lazy. You&rsquo;re cooked. No hype. One move. <b>Put down the thinking. Start the doing.</b></p>
+    </div>
+    <div class="hero-foot reveal d4">
+      <a href="#solves" class="scrolldown"><span class="arr">&darr;</span> This week's solves.</a>
+      <span>One move. That&rsquo;s the whole pitch.</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img class="bg" src="assets/img/hero.jpg" alt="Laundry on a Peloton" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<div class=\'imgfail\' data-label=\'No pep talk. Just the move.\'></div>');">
+    <div class="scrim"></div>
+  </div>
+</section>
+
+<section class="signal" id="join">
+  <div class="wrap">
+    <div class="q reveal">So what&rsquo;s your excuse today?</div>
+    <div class="sub reveal">Pick the one wrecking you. We&rsquo;ll work around it.</div>
+    <div class="chips" id="chips">
+      <button class="chip" data-v="back-to-back">Meetings ate my life</button>
+      <button class="chip" data-v="on-the-road">Living in a hotel</button>
+      <button class="chip" data-v="desk-all-day">Chained to a desk</button>
+      <button class="chip" data-v="no-sleep">Running on no sleep</button>
+      <button class="chip" data-v="chaos">Total dumpster fire</button>
+    </div>
+    <div id="signupForm">
+      <div class="emailrow">
+        <input type="email" id="email" placeholder="your@email.com" aria-label="Email">
+        <button id="submitBtn">Solve it</button>
+      </div>
+      <p class="micro">One solve a week. No cheerleading. No &ldquo;you got this.&rdquo; Just the move.</p>
+    </div>
+    <div id="signupDone" style="display:none;">
+      <p class="done">Good. No takebacks. See you Tuesday.</p>
+    </div>
+  </div>
+</section>
+
+<section class="solves" id="solves">
+  <div class="wrap">
+    <div class="sect-head">
+      <h2>This Week.<br>No Filler.</h2>
+      <div class="meta" id="weekMeta">WEEK 001 &middot; <b>5 SOLVES</b><br>updated every tuesday</div>
+    </div>
+    <div class="grid">
+      <div id="weekCards" style="display:contents"><article class="card" data-key="on-the-road"><a class="card-link" href="#" data-slug="your-gym-membership-is-a-donation" aria-label="Read Your Gym Membership Is a Donation."></a><div class="card-photo"><img src="assets/img/movement.jpg" alt="" loading="lazy" style="object-position:center 20%"><span class="code">TUE-001</span><span class="doit">3 WALKS</span></div><div class="card-body"><div class="card-cat">Movement &middot; Living in a hotel</div><div class="card-title">Your Gym Membership Is a Donation.</div><div class="card-dek">You don’t have a gym membership. You have a monthly reminder that you quit, billed on the 1st.</div></div></article><article class="card" data-key="back-to-back"><a class="card-link" href="#" data-slug="motivation-is-a-liar" aria-label="Read Motivation Is a Liar."></a><div class="card-photo"><img src="assets/img/mind.jpg" alt="" loading="lazy" style="object-position:center 25%"><span class="code">TUE-002</span><span class="doit">TONIGHT</span></div><div class="card-body"><div class="card-cat">Mind &middot; Meetings ate my life</div><div class="card-title">Motivation Is a Liar.</div><div class="card-dek">You’ve been waiting to feel ready for years. Ready isn’t coming. Ready ghosted you in 2019.</div></div></article><article class="card" data-key="desk-all-day"><a class="card-link" href="#" data-slug="stop-eating-like-youre-being-graded" aria-label="Read Stop Eating Like You’re Being Graded."></a><div class="card-photo"><img src="assets/img/fuel.jpg" alt="" loading="lazy" style="object-position:center 30%"><span class="code">TUE-003</span><span class="doit">BREAKFAST</span></div><div class="card-body"><div class="card-cat">Fuel &middot; Chained to a desk</div><div class="card-title">Stop Eating Like You’re Being Graded.</div><div class="card-dek">Every diet you’ve ever quit, you quit the same way: one bad day, and you decided the whole month was ruined.</div></div></article><article class="card" data-key="no-sleep"><a class="card-link" href="#" data-slug="tired-isnt-a-personality" aria-label="Read Tired Isn’t a Personality."></a><div class="card-photo"><img src="assets/img/recovery.jpg" alt="" loading="lazy" style="object-position:center 30%"><span class="code">TUE-004</span><span class="doit">7 DAYS</span></div><div class="card-body"><div class="card-cat">Recovery &middot; Running on no sleep</div><div class="card-title">Tired Isn’t a Personality.</div><div class="card-dek">You’re not tired because you’re busy. You’re tired because you sleep like a teenager and wake up like a hostage.</div></div></article><article class="card" data-key="chaos"><a class="card-link" href="#" data-slug="dont-start-over-start-smaller" aria-label="Read Don’t Start Over. Start Smaller."></a><div class="card-photo"><img src="assets/img/habit.jpg" alt="" loading="lazy" style="object-position:center 15%"><span class="code">TUE-005</span><span class="doit">HALF</span></div><div class="card-body"><div class="card-cat">Habit &middot; Total dumpster fire</div><div class="card-title">Don’t Start Over. Start Smaller.</div><div class="card-dek">You’ve restarted the same plan four times since October. The plan isn’t the problem. The size is.</div></div></article></div>
+      <article class="card" style="background:var(--ink);">
+        <div class="card-body" style="justify-content:center;align-items:flex-start;min-height:200px;">
+          <div class="card-cat" style="color:#ff6b5e;">The archive</div>
+          <div class="card-title" style="color:var(--paper);">Every Solve.<br>Ever.</div>
+          <div class="card-dek" style="color:rgba(243,240,230,.7);">Missed a few? Nobody&rsquo;s grading you. They&rsquo;re all still here. <a href="#" class="archive-link" style="color:var(--paper);position:relative;z-index:5;">Dig in &rarr;</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="mission" id="mission">
+  <div class="ml-bg">
+    <span style="top:12%;left:6%;">CONSISTENCY</span>
+    <span style="top:30%;right:8%;">OVER PERFECTION</span>
+    <span style="bottom:24%;left:10%;">SOMETHING</span>
+    <span style="bottom:14%;right:14%;">BEATS NOTHING</span>
+    <span style="top:55%;left:40%;">QUIT THE THEATER</span>
+  </div>
+  <div class="wrap" style="position:relative;z-index:2;">
+    <div class="label">What is Solve for Tuesday?</div>
+    <h2>The best plan is the one you&rsquo;ll actually do. The rest is theater.</h2>
+    <div class="body">
+      <p>Not the one a coach with a podcast sold you. The one you&rsquo;ll do today, in the body you&rsquo;ve got. The rest is cosplay.</p>
+      <p>Health isn&rsquo;t a meal-prep photo. It&rsquo;s a thousand boring choices nobody claps for. The clapping is for people who aren&rsquo;t doing it.</p>
+      <p class="why">This is for the people who realize that solving for Tuesday is the unlock they&rsquo;ve been looking for.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closer">
+  <div class="wrap">
+    <div class="big">In, or<br><span class="red">not.</span></div>
+    <p class="sub">We&rsquo;re not asking for your first born. Just one Tuesday. No pep talk.</p>
+    <div class="emailrow">
+      <input type="email" id="email2" placeholder="your@email.com" aria-label="Email">
+      <button id="submitBtn2">I&rsquo;m in</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="#top" class="mark" aria-label="Solve for Tuesday">
+      <span class="pill">TUE</span>
+      <span class="card"><span class="sv">solve</span><span class="ft">for tuesday</span></span>
+    </a>
+    <span class="fmono">SFT&mdash;001 &middot; <b>Truth, then the move.</b> &middot; &copy; 2027</span>
+    <span class="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></span>
+  </div>
+</footer>
+
+<script src="assets/posts.js"></script>
+<script>
+  /* ===== ONE SETTING: paste your Substack address here once it exists ===== */
+  const SUBSTACK = "https://YOUR-PUBLICATION.substack.com";
+  /* ======================================================================= */
+  const CATS = {movement:["Movement","Living in a hotel","on-the-road"],mind:["Mind","Meetings ate my life","back-to-back"],fuel:["Fuel","Chained to a desk","desk-all-day"],recovery:["Recovery","Running on no sleep","no-sleep"],habit:["Habit","Total dumpster fire","chaos"]};
+  const POS = {movement:"center 20%",mind:"center 25%",fuel:"center 30%",recovery:"center 30%",habit:"center 15%"};
+  const esc = t => t.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const postUrl = slug => SUBSTACK + "/p/" + slug;
+
+  // Show the latest week whose Tuesday has arrived (Chicago time). Before launch, week 1.
+  (function renderWeek(){
+    const all = window.SOLVES || []; if(!all.length) return;
+    const today = new Date().toLocaleDateString("en-CA",{timeZone:"America/Chicago"});
+    const tuesdays = [...new Set(all.map(p=>p.tue))].sort();
+    let wk = tuesdays[0]; tuesdays.forEach(t=>{ if(t<=today) wk=t; });
+    const week = all.filter(p=>p.tue===wk);
+    const num = String(tuesdays.indexOf(wk)+1).padStart(3,"0");
+    document.getElementById("weekMeta").innerHTML = "WEEK "+num+" &middot; <b>"+week.length+" SOLVES</b><br>updated every tuesday";
+    document.getElementById("weekCards").innerHTML = week.map(p=>{ const c=CATS[p.cat];
+      return '<article class="card" data-key="'+c[2]+'"><a class="card-link" href="'+postUrl(p.slug)+'" aria-label="Read '+esc(p.title)+'"></a>'+
+        '<div class="card-photo"><img src="assets/img/'+p.cat+'.jpg" alt="" loading="lazy" style="object-position:'+POS[p.cat]+'"><span class="code">'+p.code+'</span><span class="doit">'+esc(p.doit)+'</span></div>'+
+        '<div class="card-body"><div class="card-cat">'+c[0]+' &middot; '+c[1]+'</div><div class="card-title">'+esc(p.title)+'</div><div class="card-dek">'+esc(p.dek)+'</div></div></article>'; }).join("");
+  })();
+  document.querySelectorAll(".card-link[data-slug]").forEach(a=>a.href=postUrl(a.dataset.slug));
+  document.querySelectorAll(".archive-link").forEach(a=>{ a.href = SUBSTACK + "/archive"; });
+
+  // Excuse chips
+  let tuesday = null;
+  const chips = document.querySelectorAll('.chip');
+  chips.forEach(c => c.addEventListener('click', () => {
+    chips.forEach(x => x.classList.remove('sel'));
+    c.classList.add('sel');
+    tuesday = c.dataset.v;
+  }));
+
+  // Signup: hands the email to Substack's subscribe page in a new tab.
+  // The excuse they picked rides along as a tracking tag (utm_campaign).
+  function subscribe(email){
+    const u = new URL(SUBSTACK + "/subscribe");
+    u.searchParams.set("email", email);
+    u.searchParams.set("utm_source", "website");
+    u.searchParams.set("utm_medium", "signup");
+    if(tuesday) u.searchParams.set("utm_campaign", tuesday);
+    window.open(u.toString(), "_blank", "noopener");
+  }
+  function isEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+  document.getElementById('submitBtn').addEventListener('click', () => {
+    const v = document.getElementById('email').value.trim();
+    if(!isEmail(v)){ document.getElementById('email').focus(); return; }
+    subscribe(v);
+    document.getElementById('signupForm').style.display = 'none';
+    document.getElementById('signupDone').style.display = 'block';
+  });
+  document.getElementById('submitBtn2').addEventListener('click', () => {
+    const v = document.getElementById('email2').value.trim();
+    if(!isEmail(v)){ document.getElementById('email2').focus(); return; }
+    subscribe(v);
+    document.getElementById('email2').value = '';
+    document.getElementById('submitBtn2').textContent = 'Done.';
+    setTimeout(()=>{ document.getElementById('submitBtn2').textContent = 'I\u2019m in'; }, 2200);
+  });
+  document.querySelectorAll('#email,#email2').forEach(inp=>{
+    inp.addEventListener('keydown', e=>{ if(e.key==='Enter'){ inp.closest('.emailrow').querySelector('button').click(); } });
+  });
+</script>
+
+<!-- ============ DOESN'T WORK TICKER ============ -->
+<aside class="ticker" aria-label="Satirical ticker of solves that do not work">
+  <span class="ticker-tag">The Answer</span>
+  <div class="ticker-track-wrap">
+    <div class="ticker-track" id="tickerTrack">
+      <!-- Set A -->
+      <span class="ticker-item">Drink celery juice at 4am.</span>
+      <span class="ticker-item">Manifest your abs.</span>
+      <span class="ticker-item">Buy the $300 red light panel.</span>
+      <span class="ticker-item">Journal your dreams.</span>
+      <span class="ticker-item">Optimize your morning routine for 11 hours.</span>
+      <span class="ticker-item">Grind-set at 2am. Post about it.</span>
+      <span class="ticker-item">Grounding for 8 hours.</span>
+      <span class="ticker-item">Perineum sunning.</span>
+      <span class="ticker-item">Mouth-tape your way to wealth.</span>
+      <span class="ticker-item">Microdose your Tuesday.</span>
+      <span class="ticker-item">Supplement stack: 47 pills, before dawn.</span>
+      <span class="ticker-item">Replace sleep with discipline.</span>
+      <span class="ticker-item">Buy the course. Then the mastermind. Then the mentor.</span>
+      <span class="ticker-item">Build a second brain. Ignore the first one.</span>
+      <span class="ticker-item">Track 94 biomarkers. Feel nothing.</span>
+      <span class="ticker-item">Hustle until the ambulance.</span>
+      <!-- Set B — exact duplicate for seamless loop -->
+      <span class="ticker-item">Drink celery juice at 4am.</span>
+      <span class="ticker-item">Manifest your abs.</span>
+      <span class="ticker-item">Buy the $300 red light panel.</span>
+      <span class="ticker-item">Journal your dreams.</span>
+      <span class="ticker-item">Optimize your morning routine for 11 hours.</span>
+      <span class="ticker-item">Grind-set at 2am. Post about it.</span>
+      <span class="ticker-item">Grounding for 8 hours.</span>
+      <span class="ticker-item">Perineum sunning.</span>
+      <span class="ticker-item">Mouth-tape your way to wealth.</span>
+      <span class="ticker-item">Microdose your Tuesday.</span>
+      <span class="ticker-item">Supplement stack: 47 pills, before dawn.</span>
+      <span class="ticker-item">Replace sleep with discipline.</span>
+      <span class="ticker-item">Buy the course. Then the mastermind. Then the mentor.</span>
+      <span class="ticker-item">Build a second brain. Ignore the first one.</span>
+      <span class="ticker-item">Track 94 biomarkers. Feel nothing.</span>
+      <span class="ticker-item">Hustle until the ambulance.</span>
+    </div>
+  </div>
+</aside>
+</body>
+</html>
