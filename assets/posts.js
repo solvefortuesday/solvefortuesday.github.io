@@ -1,4 +1,5 @@
-/* The week's five Solves. Add new weeks to the end; the homepage shows the latest week whose Tuesday has arrived. */
+/* Every Solve. Add new weeks to the end. The homepage shows the latest week whose Tuesday has arrived; the archive shows them all.
+   Fields: code, tue (date it publishes), cat, title, dek (the opener, word for word), doit, slug (Substack web address), move, out. */
 window.SOLVES = [
  {
   "code": "TUE-001",
@@ -7,7 +8,9 @@ window.SOLVES = [
   "title": "Your Gym Membership Is a Donation.",
   "dek": "You don’t have a gym membership. You have a monthly reminder that you quit, billed on the 1st.",
   "doit": "3 WALKS",
-  "slug": "your-gym-membership-is-a-donation"
+  "slug": "your-gym-membership-is-a-donation",
+  "move": "Three 20-minute walks this week. Nothing else. Put all three in your calendar right now, before you close this tab and forget we exist.",
+  "out": "Keep the membership if you want. Just call it what it is: a donation."
  },
  {
   "code": "TUE-002",
@@ -16,7 +19,9 @@ window.SOLVES = [
   "title": "Motivation Is a Liar.",
   "dek": "You’ve been waiting to feel ready for years. Ready isn’t coming. Ready ghosted you in 2019.",
   "doit": "TONIGHT",
-  "slug": "motivation-is-a-liar"
+  "slug": "motivation-is-a-liar",
+  "move": "Tonight, write tomorrow’s one move on paper: what, when and where. Leave it where you’ll see it first thing.",
+  "out": "Don’t wait to feel it. Do it, then feel however the hell you want."
  },
  {
   "code": "TUE-003",
@@ -25,7 +30,9 @@ window.SOLVES = [
   "title": "Stop Eating Like You’re Being Graded.",
   "dek": "Every diet you’ve ever quit, you quit the same way: one bad day, and you decided the whole month was ruined.",
   "doit": "BREAKFAST",
-  "slug": "stop-eating-like-youre-being-graded"
+  "slug": "stop-eating-like-youre-being-graded",
+  "move": "Add one protein to breakfast every day this week. Change nothing else.",
+  "out": "No grades. Just breakfast."
  },
  {
   "code": "TUE-004",
@@ -34,7 +41,9 @@ window.SOLVES = [
   "title": "Tired Isn’t a Personality.",
   "dek": "You’re not tired because you’re busy. You’re tired because you sleep like a teenager and wake up like a hostage.",
   "doit": "7 DAYS",
-  "slug": "tired-isnt-a-personality"
+  "slug": "tired-isnt-a-personality",
+  "move": "Pick one wake time and keep it for seven days straight. Weekends included. No “just this once.”",
+  "out": "Tired is a state. It’s not a personality."
  },
  {
   "code": "TUE-005",
@@ -43,7 +52,9 @@ window.SOLVES = [
   "title": "Don’t Start Over. Start Smaller.",
   "dek": "You’ve restarted the same plan four times since October. The plan isn’t the problem. The size is.",
   "doit": "HALF",
-  "slug": "dont-start-over-start-smaller"
+  "slug": "dont-start-over-start-smaller",
+  "move": "Pick one habit. Cut it in half. Do the half every day this week.",
+  "out": "Smaller isn’t quitting. It’s the only version that lasts."
  },
  {
   "code": "TUE-006",
@@ -52,7 +63,9 @@ window.SOLVES = [
   "title": "Ten Minutes Is a Workout.",
   "dek": "You skipped today’s workout because you only had ten minutes. So you did zero. Genius.",
   "doit": "10 MIN",
-  "slug": "ten-minutes-is-a-workout"
+  "slug": "ten-minutes-is-a-workout",
+  "move": "Ten minutes of any movement, every day this week. Set a timer. Stop when it rings if you want.",
+  "out": "Ten beats zero. That’s the whole math."
  },
  {
   "code": "TUE-007",
@@ -61,7 +74,9 @@ window.SOLVES = [
   "title": "You’re Not Lazy. You’re Overbooked.",
   "dek": "Your calendar has more say over your health than you do. And you handed it the keys.",
   "doit": "1 MEETING",
-  "slug": "youre-not-lazy-youre-overbooked"
+  "slug": "youre-not-lazy-youre-overbooked",
+  "move": "Find one recurring meeting this week. Cancel it, cut it in half, or ask for the notes instead.",
+  "out": "Take one hour back. Spend it on you."
  },
  {
   "code": "TUE-008",
@@ -70,7 +85,9 @@ window.SOLVES = [
   "title": "Diets Fail. You Didn’t.",
   "dek": "Three diet apps. Three failures. Same ending every time. At some point, you have to suspect the apps.",
   "doit": "DELETE",
-  "slug": "diets-fail-you-didnt"
+  "slug": "diets-fail-you-didnt",
+  "move": "Delete the diet app. Keep the protein at breakfast. That’s the plan.",
+  "out": "You didn’t fail the diet. The diet failed real life."
  },
  {
   "code": "TUE-009",
@@ -79,7 +96,9 @@ window.SOLVES = [
   "title": "Your Bed Is Not an Office.",
   "dek": "You can’t sleep because your bed is where you work, scroll, worry and eat chips. Sleep is the guest who never gets a room.",
   "doit": "NO LAPTOP",
-  "slug": "your-bed-is-not-an-office"
+  "slug": "your-bed-is-not-an-office",
+  "move": "No laptop in bed this week. Work anywhere else in the house.",
+  "out": "The bed has one job. Let it do it."
  },
  {
   "code": "TUE-010",
@@ -88,7 +107,9 @@ window.SOLVES = [
   "title": "When It All Falls Apart.",
   "dek": "“Starting fresh Monday” is the most expensive lie you tell yourself.",
   "doit": "1 STEP",
-  "slug": "when-it-all-falls-apart"
+  "slug": "when-it-all-falls-apart",
+  "move": "Before bed, pick the smallest version of what you skipped. Do it. Go to sleep.",
+  "out": "Put down the thinking. Start the doing."
  },
  {
   "code": "TUE-011",
@@ -97,7 +118,9 @@ window.SOLVES = [
   "title": "The Before-Coffee Ten.",
   "dek": "You stand in your kitchen doing absolutely nothing for four minutes every single morning. That’s your workout. You’ve just never used it.",
   "doit": "10 SQUATS",
-  "slug": "the-before-coffee-ten"
+  "slug": "the-before-coffee-ten",
+  "move": "Ten squats before your first coffee, every morning this week. While it brews.",
+  "out": "Now you’ve earned the coffee. Sort of."
  },
  {
   "code": "TUE-012",
@@ -106,7 +129,9 @@ window.SOLVES = [
   "title": "Your Calendar Is a Confession.",
   "dek": "Your calendar says you don’t actually care about your health. And your calendar doesn’t lie.",
   "doit": "BLOCK 1 HR",
-  "slug": "your-calendar-is-a-confession"
+  "slug": "your-calendar-is-a-confession",
+  "move": "Block one hour next week that belongs to you. Name it, protect it and show up for it.",
+  "out": "If it’s not on the calendar, it’s a wish."
  },
  {
   "code": "TUE-013",
@@ -115,7 +140,9 @@ window.SOLVES = [
   "title": "Eat Breakfast or Don’t. Just Decide.",
   "dek": "You’ve spent more energy arguing with yourself about breakfast this year than you’ve spent eating it.",
   "doit": "DECIDE",
-  "slug": "eat-breakfast-or-dont-just-decide"
+  "slug": "eat-breakfast-or-dont-just-decide",
+  "move": "Pick one: breakfast or no breakfast. Do the same thing for seven days.",
+  "out": "Decide once. Stop arguing with your toaster."
  },
  {
   "code": "TUE-014",
@@ -124,7 +151,9 @@ window.SOLVES = [
   "title": "The Snooze Button Is Stealing From You.",
   "dek": "Every time you hit snooze, you’re choosing the worst sleep of your night and calling it a reward.",
   "doit": "ACROSS THE ROOM",
-  "slug": "the-snooze-button-is-stealing-from-you"
+  "slug": "the-snooze-button-is-stealing-from-you",
+  "move": "Put the alarm across the room tonight. When it goes off, stand up and stay up.",
+  "out": "Nine more minutes was never the answer."
  },
  {
   "code": "TUE-015",
@@ -133,7 +162,9 @@ window.SOLVES = [
   "title": "The All-or-Nothing Trap.",
   "dek": "You don’t have a discipline problem. You have a “perfect or nothing” problem, and nothing keeps winning.",
   "doit": "10 PERCENT",
-  "slug": "the-all-or-nothing-trap"
+  "slug": "the-all-or-nothing-trap",
+  "move": "On the bad days this week, do 10 percent. Not zero.",
+  "out": "Something beats nothing. Always."
  },
  {
   "code": "TUE-016",
@@ -142,7 +173,9 @@ window.SOLVES = [
   "title": "You Will Never Feel Like It. Go Anyway.",
   "dek": "You’re never going to feel like it. Not tomorrow, not in the spring, not after this busy stretch. Never.",
   "doit": "SHOES",
-  "slug": "you-will-never-feel-like-it-go-anyway"
+  "slug": "you-will-never-feel-like-it-go-anyway",
+  "move": "Shoes by the door tonight. When you see them tomorrow, put them on and walk out.",
+  "out": "You’ll never feel like it. Go anyway."
  },
  {
   "code": "TUE-017",
@@ -151,7 +184,9 @@ window.SOLVES = [
   "title": "Stop Announcing Your Plans.",
   "dek": "Telling everyone your plan felt like progress. It was actually the moment you quit.",
   "doit": "2 WEEKS",
-  "slug": "stop-announcing-your-plans"
+  "slug": "stop-announcing-your-plans",
+  "move": "Pick one thing. Tell nobody. Do it for two weeks.",
+  "out": "Let them find out."
  },
  {
   "code": "TUE-018",
@@ -160,7 +195,9 @@ window.SOLVES = [
   "title": "The 3 P.M. Crash Isn’t Normal.",
   "dek": "Your 3 p.m. crash isn’t your body failing. It’s your lunch sending you the bill.",
   "doit": "BEFORE 1 P.M.",
-  "slug": "the-3-p-m-crash-isnt-normal"
+  "slug": "the-3-p-m-crash-isnt-normal",
+  "move": "Eat lunch before 1 p.m. every workday this week, with protein in it.",
+  "out": "3 p.m. will thank you. Quietly."
  },
  {
   "code": "TUE-019",
@@ -169,7 +206,9 @@ window.SOLVES = [
   "title": "Sleeping In Doesn’t Fix It.",
   "dek": "Sleeping until 10 on Saturday is exactly why you feel like garbage on Monday. You’ve been catching up straight into a hole.",
   "doit": "WAKE TIME",
-  "slug": "sleeping-in-doesnt-fix-it"
+  "slug": "sleeping-in-doesnt-fix-it",
+  "move": "Keep your weekend wake time within an hour of your weekday one. Need more sleep? Go to bed earlier.",
+  "out": "Monday doesn’t have to feel like a hangover."
  },
  {
   "code": "TUE-020",
@@ -178,7 +217,9 @@ window.SOLVES = [
   "title": "Your Habit Is Too Big.",
   "dek": "Your morning routine would break a monk. No wonder it broke you in two days.",
   "doit": "2 MIN",
-  "slug": "your-habit-is-too-big"
+  "slug": "your-habit-is-too-big",
+  "move": "Shrink one habit to two minutes. Do those two minutes every day this week.",
+  "out": "Make it embarrassingly small. Then do it."
  },
  {
   "code": "TUE-021",
@@ -187,7 +228,9 @@ window.SOLVES = [
   "title": "Your Living Room Is a Gym.",
   "dek": "The gym isn’t too far away. You just found an excuse that’s closer.",
   "doit": "2X THIS WEEK",
-  "slug": "your-living-room-is-a-gym"
+  "slug": "your-living-room-is-a-gym",
+  "move": "Three rounds of 10 squats, 10 push-ups and a 30-second plank. Twice this week.",
+  "out": "Commute time: zero."
  },
  {
   "code": "TUE-022",
@@ -196,7 +239,9 @@ window.SOLVES = [
   "title": "Their Morning Routine Has a Lighting Crew.",
   "dek": "You’re comparing your real life to someone else’s production schedule. And you’re losing. Every night.",
   "doit": "UNFOLLOW 5",
-  "slug": "their-morning-routine-has-a-lighting-crew"
+  "slug": "their-morning-routine-has-a-lighting-crew",
+  "move": "Unfollow five accounts that make you feel behind. Today.",
+  "out": "Your mornings don’t need an audience."
  },
  {
   "code": "TUE-023",
@@ -205,7 +250,9 @@ window.SOLVES = [
   "title": "Protein First. Then Whatever.",
   "dek": "You’re not out of control at dinner. You’re eating the meal backwards.",
   "doit": "EVERY MEAL",
-  "slug": "protein-first-then-whatever"
+  "slug": "protein-first-then-whatever",
+  "move": "Start every meal with the protein this week. Eat the rest however you want.",
+  "out": "Protein first. Then live your life."
  },
  {
   "code": "TUE-024",
@@ -214,7 +261,9 @@ window.SOLVES = [
   "title": "Caffeine Has a Long Tail.",
   "dek": "You don’t have insomnia. You have a 4 p.m. latte.",
   "doit": "2 P.M.",
-  "slug": "caffeine-has-a-long-tail"
+  "slug": "caffeine-has-a-long-tail",
+  "move": "No caffeine after 2 p.m. this week. Including the “small” one.",
+  "out": "Your 4 p.m. latte has been sleeping in your bed."
  },
  {
   "code": "TUE-025",
@@ -223,7 +272,9 @@ window.SOLVES = [
   "title": "Delete the Streak.",
   "dek": "One night of bad gas station sushi erased 87 days of your progress. Except it didn’t. The app just made you believe it.",
   "doit": "TALLY",
-  "slug": "delete-the-streak"
+  "slug": "delete-the-streak",
+  "move": "Kill the streak app. Track it with tally marks on paper instead.",
+  "out": "Count the wins. Not the gaps."
  },
  {
   "code": "TUE-026",
@@ -232,7 +283,9 @@ window.SOLVES = [
   "title": "Stairs Are Free.",
   "dek": "You rode an elevator up two floors, then complained about your step count. Read that again.",
   "doit": "EVERY STAIRCASE",
-  "slug": "stairs-are-free"
+  "slug": "stairs-are-free",
+  "move": "Take every staircase this week. Every single one.",
+  "out": "The elevator will survive without you."
  },
  {
   "code": "TUE-027",
@@ -241,7 +294,9 @@ window.SOLVES = [
   "title": "Your Brain Isn’t Broken. It’s Full.",
   "dek": "You’re not losing your mind. You’re using it as a storage unit.",
   "doit": "10-MIN DUMP",
-  "slug": "your-brain-isnt-broken-its-full"
+  "slug": "your-brain-isnt-broken-its-full",
+  "move": "Ten minutes, one sheet of paper, everything in your head. Then circle three.",
+  "out": "Empty the drawer. Then find your keys."
  },
  {
   "code": "TUE-028",
@@ -250,7 +305,9 @@ window.SOLVES = [
   "title": "Coffee Is Not Breakfast.",
   "dek": "Two cold brews isn’t breakfast. It’s a loan. The muffin at 11 a.m. is the interest.",
   "doit": "BEFORE COFFEE #2",
-  "slug": "coffee-is-not-breakfast"
+  "slug": "coffee-is-not-breakfast",
+  "move": "Eat something with protein before your second coffee, every day this week.",
+  "out": "Keep the coffee. Add the food."
  },
  {
   "code": "TUE-029",
@@ -259,7 +316,9 @@ window.SOLVES = [
   "title": "Your Bedroom Is Lit Like a Casino.",
   "dek": "Your bedroom has more blinking lights than a slot machine, and you wonder why you can’t sleep.",
   "doit": "DARK ROOM",
-  "slug": "your-bedroom-is-lit-like-a-casino"
+  "slug": "your-bedroom-is-lit-like-a-casino",
+  "move": "Tonight: tape over every little light, cover the window and turn the heat down a few degrees.",
+  "out": "The house always wins. Not tonight."
  },
  {
   "code": "TUE-030",
@@ -268,7 +327,9 @@ window.SOLVES = [
   "title": "Never Two Zeros.",
   "dek": "Missing one day has never killed a habit. Missing the second day kills almost all of them.",
   "doit": "NEVER TWO",
-  "slug": "never-two-zeros"
+  "slug": "never-two-zeros",
+  "move": "Miss a day, fine. Never miss two in a row. Starting today.",
+  "out": "One zero is a day. Two is a decision."
  },
  {
   "code": "TUE-031",
@@ -277,7 +338,9 @@ window.SOLVES = [
   "title": "The Commercial-Break Squat.",
   "dek": "You sat for three hours last night, and the only muscle you used was your thumb.",
   "doit": "EVERY EPISODE",
-  "slug": "the-commercial-break-squat"
+  "slug": "the-commercial-break-squat",
+  "move": "Before you sit down for TV, ten squats. Ten more between every episode.",
+  "out": "Your show. Your squats. Your business."
  },
  {
   "code": "TUE-032",
@@ -286,7 +349,9 @@ window.SOLVES = [
   "title": "Stop Saying “Crazy Busy.”",
   "dek": "“Crazy busy” isn’t a status update. It’s an excuse you’ve said so often you started believing it.",
   "doit": "CUT ONE THING",
-  "slug": "stop-saying-crazy-busy"
+  "slug": "stop-saying-crazy-busy",
+  "move": "Write down what’s actually taking your time this week. Then cut one thing.",
+  "out": "Less busy is a choice. Make one."
  },
  {
   "code": "TUE-033",
@@ -295,7 +360,9 @@ window.SOLVES = [
   "title": "Yes, Another Post About Water. Drink It.",
   "dek": "Three coffees, zero water, and you’re shocked your head hurts at 2 p.m. Come on.",
   "doit": "1 GLASS",
-  "slug": "yes-another-post-about-water-drink-it"
+  "slug": "yes-another-post-about-water-drink-it",
+  "move": "One full glass of water before your first coffee, every morning this week.",
+  "out": "Revolutionary, we know. Drink it anyway."
  },
  {
   "code": "TUE-034",
@@ -304,7 +371,9 @@ window.SOLVES = [
   "title": "The Nap Rules.",
   "dek": "Your Sunday nap is stealing your Sunday night, and Monday is paying for it.",
   "doit": "20 MIN",
-  "slug": "the-nap-rules"
+  "slug": "the-nap-rules",
+  "move": "Twenty minutes max, before 3 p.m., alarm set.",
+  "out": "Nap like a professional, not a toddler."
  },
  {
   "code": "TUE-035",
@@ -313,7 +382,9 @@ window.SOLVES = [
   "title": "Missing Once Is Normal.",
   "dek": "You’re not inconsistent. You just never planned for the day life punches you in the face.",
   "doit": "PLAN THE MISS",
-  "slug": "missing-once-is-normal"
+  "slug": "missing-once-is-normal",
+  "move": "Write down what you’ll do the day after a miss. Put it where you’ll see it.",
+  "out": "Plan the miss. Then it’s not a crisis."
  },
  {
   "code": "TUE-036",
@@ -322,7 +393,9 @@ window.SOLVES = [
   "title": "The Hotel Room Reset.",
   "dek": "You flew 1,200 miles and still managed to make the trip about a gym you were never going to use.",
   "doit": "20 MIN",
-  "slug": "the-hotel-room-reset"
+  "slug": "the-hotel-room-reset",
+  "move": "Tomorrow, phone stays face down. Timer on. Start the loop.",
+  "out": "Put down the thinking. Start the doing."
  },
  {
   "code": "TUE-037",
@@ -331,7 +404,9 @@ window.SOLVES = [
   "title": "Not Every Email Deserves You.",
   "dek": "You don’t work slowly. You get interrupted forty times a day, and you’re the one doing most of the interrupting.",
   "doit": "3 TIMES",
-  "slug": "not-every-email-deserves-you"
+  "slug": "not-every-email-deserves-you",
+  "move": "Check email at three set times today. Close it the rest of the time.",
+  "out": "The inbox can wait. It always could."
  },
  {
   "code": "TUE-038",
@@ -340,7 +415,9 @@ window.SOLVES = [
   "title": "Fruit Is Not Trying to Kill You.",
   "dek": "You’re scared of a banana, and you just ate a cookie because the wrapper said “protein.” We need to talk.",
   "doit": "1 A DAY",
-  "slug": "fruit-is-not-trying-to-kill-you"
+  "slug": "fruit-is-not-trying-to-kill-you",
+  "move": "One piece of fruit a day this week. Keep it where you can see it.",
+  "out": "Make peace with the banana."
  },
  {
   "code": "TUE-039",
@@ -349,7 +426,9 @@ window.SOLVES = [
   "title": "Wind Down Like You Mean It.",
   "dek": "You treat bedtime like closing a laptop lid, then lie awake for an hour wondering what’s wrong with you.",
   "doit": "SAME 3 STEPS",
-  "slug": "wind-down-like-you-mean-it"
+  "slug": "wind-down-like-you-mean-it",
+  "move": "Pick three steps. Same three, same order, every night this week.",
+  "out": "Land the plane. Don’t crash it."
  },
  {
   "code": "TUE-040",
@@ -358,6 +437,8 @@ window.SOLVES = [
   "title": "Leave Your Shoes Where You’ll Trip Over Them.",
   "dek": "You hid your running shoes behind a suit you’ll never wear, then blamed your willpower.",
   "doit": "IN YOUR WAY",
-  "slug": "leave-your-shoes-where-youll-trip-over-them"
+  "slug": "leave-your-shoes-where-youll-trip-over-them",
+  "move": "Pick one habit. Put the thing it needs directly in your way tonight.",
+  "out": "Make it easy to trip into."
  }
 ];

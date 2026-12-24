@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.className="js";</script>
+<title>About · Solve for Tuesday</title>
+<meta name="description" content="You&rsquo;re not lazy. You&rsquo;re cooked. Why Solve for Tuesday exists, who it&rsquo;s for and why there&rsquo;s no face behind it.">
+<link rel="canonical" href="https://solvefortuesday.com/about">
+<meta name="theme-color" content="#16160f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Solve for Tuesday">
+<meta property="og:title" content="About · Solve for Tuesday">
+<meta property="og:description" content="You&rsquo;re not lazy. You&rsquo;re cooked. Why Solve for Tuesday exists, who it&rsquo;s for and why there&rsquo;s no face behind it.">
+<meta property="og:url" content="https://solvefortuesday.com/about">
+<meta property="og:image" content="https://solvefortuesday.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .closer-mini{padding:72px 0 80px;border-top:2px solid var(--ink);}
+  .closer-mini h2{font-family:var(--grotesk);font-weight:900;font-size:clamp(44px,8vw,104px);line-height:.82;text-transform:uppercase;letter-spacing:-.03em;margin-bottom:26px;}
+  .closer-mini h2 .red{color:var(--blood);}
+  .reality{font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.45;color:var(--ink-soft);margin:-8px 0 24px;max-width:520px;}
+  .done{font-family:var(--serif);font-weight:500;font-size:20px;}
+  .meta-line{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);margin-top:26px;}
+  .meta-line b{color:var(--ink);}
+
+  .ab-h{font-family:var(--grotesk);font-weight:900;font-size:clamp(40px,6.4vw,92px);line-height:.84;text-transform:uppercase;letter-spacing:-.025em;max-width:16ch;}
+  .ab-lede{font-size:clamp(18px,1.8vw,21px);color:var(--ink-soft);max-width:600px;margin-top:20px;line-height:1.55;}
+  .ab-lede b{font-weight:600;color:var(--ink);}
+  .dark .ab-lede,.dark .ab-body p{color:rgba(243,240,230,.82);}
+  .ab-note{font-size:17px;color:var(--ink-soft);max-width:680px;margin-top:40px;line-height:1.6;}
+  .ab-note b{font-weight:600;color:var(--ink);}
+  #excuses,#foryou{padding:90px 0;}
+  /* flip cards */
+  .flips{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:40px;}
+  .flip{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;perspective:1200px;aspect-ratio:3/4.3;text-align:left;}
+  .fi{position:relative;display:block;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d;}
+  .flip.on .fi{transform:rotateY(180deg);}
+  .ff,.fb{position:absolute;inset:0;display:flex;flex-direction:column;padding:18px 16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:2px solid var(--ink);}
+  .ff{background:var(--paper);justify-content:space-between;}
+  .flip:hover .ff{background:var(--paper-2);}
+  .fb{background:var(--ink);color:var(--paper);transform:rotateY(180deg);justify-content:flex-start;gap:16px;}
+  .fc{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--ash);}
+  .fb .fc{color:var(--blood-light);}
+  .fe{font-family:var(--grotesk);font-weight:900;font-size:clamp(24px,2.4vw,34px);line-height:.92;text-transform:uppercase;}
+  .fh{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border-top:1px solid var(--ash-line);padding-top:10px;}
+  .fm{font-family:var(--serif);font-weight:600;font-size:clamp(14px,1.15vw,16px);line-height:1.38;color:var(--paper);}
+  .ft{display:none;}
+  .flip:focus-visible{outline:3px solid var(--blood);outline-offset:3px;}
+  .flip-score{font-family:var(--grotesk);font-weight:900;font-size:clamp(24px,3vw,36px);text-transform:uppercase;margin-top:28px;line-height:1;}
+  @media(max-width:1000px){.flips{grid-template-columns:repeat(3,minmax(0,1fr));}}
+  @media(max-width:600px){.flips{grid-template-columns:repeat(2,minmax(0,1fr));}.flip{aspect-ratio:3/4.6;}.fm{font-size:13.5px;}.fe{font-size:22px;}}
+  @media(prefers-reduced-motion:reduce){.fi{transition:none;}}
+  /* photo breaks */
+  .pb{position:relative;height:72vh;min-height:420px;overflow:hidden;background:var(--ink);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);}
+  .pb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:grayscale(1);will-change:transform;}
+  .pb .wrap{position:relative;height:100%;display:flex;align-items:flex-end;padding-bottom:40px;}
+  .pb-cap{background:var(--ink);color:var(--paper);font-family:var(--grotesk);font-weight:900;font-size:clamp(34px,5.4vw,76px);line-height:.86;text-transform:uppercase;letter-spacing:-.02em;padding:18px 22px 16px;max-width:14ch;}
+  .pb-cap span{color:var(--blood-light);}
+  /* building solve */
+  .build{position:relative;height:260vh;}
+  .build-pin{position:sticky;top:62px;min-height:calc(100vh - 62px);display:flex;align-items:center;padding:40px 0;}
+  .steps-b{margin-top:34px;max-width:820px;border-top:2px solid var(--ink);}
+  .sb{padding:18px 0;border-bottom:1px solid var(--ash-line);opacity:.12;transform:translateY(12px);transition:opacity .5s,transform .5s;}
+  .sb.in{opacity:1;transform:none;}
+  .sb .sl{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ash);display:block;margin-bottom:6px;}
+  .sb p{font-family:var(--serif);font-weight:600;font-size:clamp(20px,2.4vw,28px);line-height:1.3;color:var(--ink);}
+  .sb.mv{background:var(--ink);padding:20px 22px;border-bottom:0;}
+  .sb.mv .sl{color:var(--ash-line);}
+  .sb.mv p{color:var(--paper);}
+  .sb.out p{font-family:var(--grotesk);font-weight:900;text-transform:uppercase;font-size:clamp(28px,3.4vw,44px);}
+  html:not(.js) .build{height:auto;} html:not(.js) .build-pin{position:static;} html:not(.js) .sb{opacity:1;transform:none;}
+  @media(prefers-reduced-motion:reduce){.build{height:auto;}.build-pin{position:static;}.sb{opacity:1;transform:none;}}
+  /* checklist */
+  .checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink);margin-top:34px;max-width:1000px;}
+  .checks button{background:var(--paper);border:0;font:inherit;text-align:left;padding:20px 22px 20px 64px;cursor:pointer;position:relative;font-size:clamp(17px,1.6vw,20px);line-height:1.4;color:var(--ink);min-height:84px;transition:background .2s;}
+  .checks button::before{content:"";position:absolute;left:22px;top:22px;width:22px;height:22px;border:2px solid var(--ink);}
+  .checks button:hover{background:var(--paper-2);}
+  .checks button.on{background:var(--ink);color:var(--paper);}
+  .checks button.on::before{border-color:var(--paper);background:var(--blood-light);}
+  .checks button:focus-visible{outline:3px solid var(--blood);outline-offset:-3px;}
+  .check-score{font-family:var(--grotesk);font-weight:900;font-size:clamp(26px,3.4vw,42px);text-transform:uppercase;margin-top:28px;line-height:1;min-height:1em;}
+  @media(max-width:700px){.checks{grid-template-columns:minmax(0,1fr);}}
+  /* typed line */
+  #behind{padding:110px 0;}
+  .type{min-height:1.7em;}
+  .type:not(.done)::after{content:"";display:inline-block;width:.08em;height:.8em;background:var(--blood-light);margin-left:.06em;vertical-align:baseline;animation:blink .8s steps(1) infinite;}
+  @keyframes blink{50%{opacity:0;}}
+  .ab-body{margin-top:30px;max-width:640px;}
+  .ab-body p{font-size:clamp(18px,1.9vw,22px);line-height:1.6;margin-bottom:16px;}
+  .ab-body b{font-weight:600;color:var(--paper);}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a href="index.html" class="wm" aria-label="Solve for Tuesday, home"><span class="wm-s">solve</span><span class="wm-f">for tuesday</span></a>
+    <nav id="mainnav" aria-label="Main">
+      <a href="archive.html">This Week</a><a href="about.html" aria-current="page">About</a><a href="rules.html">The Rules</a><a href="faq.html">FAQ</a><a href="#" class="join" data-sub="subscribe" data-medium="header">Get the email</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav">Menu</button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <span class="label">About</span>
+    <h1 class="type" id="typed" data-text="So what the hell is this?">So what the hell is this?</h1>
+    <p class="lede">A free email every Tuesday. Five two-minute reads, one move each. No guru. No 5 a.m. podcast. No &ldquo;journey.&rdquo; <b>Just the truth about why your week keeps catching fire, and the one thing to do about it.</b> Poke around. We&rsquo;ll wait.</p>
+    <div class="cta-row"><a href="#" class="cta" data-sub="subscribe" data-medium="about-hero">Click here if you want your pants to fit &rarr;</a></div>
+  </div>
+</section>
+
+<section class="section" id="excuses">
+  <div class="wrap">
+    <span class="label">01 &middot; What lands Tuesday</span>
+    <h2 class="ab-h">Five excuses.<br>Click the ones you&rsquo;ve used.</h2>
+    <p class="ab-lede">Don&rsquo;t lie. We can&rsquo;t see you, but we know. <b>Every Tuesday has one Solve for each of these.</b> Flip a card and you get the move. That&rsquo;s the whole product. Yes, really. Five cards. Sorry it&rsquo;s not a 90-day program with a private Facebook group.</p>
+    <div class="flips" id="flips"></div>
+    <p class="flip-score" id="flipScore">Nothing flipped yet. Liar.</p>
+    <div class="flip-cta" id="flipCta" hidden><div class="cta-row"><a href="#" class="cta" data-sub="subscribe" data-medium="about-flips">Click here if deli meat is your only protein &rarr;</a></div></div>
+    <p class="ab-note">Plus: once a month, <b>Honest Truth</b> takes one wellness myth apart. Once a quarter, <b>Tried Everything</b> answers a real reader&rsquo;s confession, shared with permission. Never made up.</p>
+  </div>
+</section>
+
+<section class="pb"><img src="assets/img/story/p9-step-up.jpg" alt="A woman doing step-ups onto a bench in a basement, laundry in the background" loading="lazy" data-pull><div class="wrap"><p class="pb-cap">Not pretty. <span>Done.</span></p></div></section>
+
+<section class="build" id="build" aria-label="What a Solve looks like">
+  <div class="build-pin">
+    <div class="wrap">
+      <span class="label">02 &middot; What a Solve looks like</span>
+      <h2 class="ab-h">Story. Turn.<br>The move.</h2>
+      <p class="ab-lede">About 400 words, two minutes. Here&rsquo;s the spine of one. TUE-048, <b>The Meeting Pastries Are a Trap.</b></p>
+      <div class="steps-b">
+        <div class="sb" data-s="1"><span class="sl">The turn</span><p>You didn&rsquo;t choose that pastry. Boredom did. Boredom is a terrible nutritionist.</p></div>
+        <div class="sb mv" data-s="2"><span class="sl">The move</span><p>Eat a real breakfast. Pass the pastry tray once this week.</p></div>
+        <div class="sb out" data-s="3"><span class="sl">Out</span><p>Boredom isn&rsquo;t hunger.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pb"><img src="assets/img/story/p8-incline-pushup.jpg" alt="A man doing push-ups with his hands on a bench, straining" loading="lazy" data-pull><div class="wrap"><p class="pb-cap">Something beats <span>nothing.</span></p></div></section>
+
+<section class="section dark" id="behind">
+  <div class="wrap">
+    <span class="label">03 &middot; Why this exists</span>
+    <h2 class="ab-h">Nobody built this.<br>So we did.</h2>
+    <div class="ab-body">
+      <p>A blog like this didn&rsquo;t exist. There&rsquo;s a 47-step morning routine. A supplement stack that costs more than your car payment. A guy on the internet who wants you to sun your perineum. There was nothing for the person whose week is on fire and who still wants to do one thing right.</p>
+      <p>Modern wellness is a goat rodeo. <b>Solve is here to clear the arena and get you to the work.</b> One move. Then the next Tuesday. Then the one after that.</p>
+      <p>No face. No guru. No course with a headshot on it. Just the move.</p>
+    </div>
+  </div>
+</section>
+<section class="closer-mini">
+  <div class="wrap">
+    <h2>In, or<br><span class="red">out.</span></h2>
+    <p class="reality">We&rsquo;re not asking you to quit carbs. We&rsquo;re asking you to open one email.</p>
+    <form class="signup" data-medium="about" novalidate>
+      <div class="emailrow">
+        <input type="email" name="email" placeholder="your@email.com" aria-label="Your email" autocomplete="email" required>
+        <button type="submit">I&rsquo;m in</button>
+      </div>
+    </form>
+    <p class="signup-done done" hidden>Good. No takebacks. See you Tuesday.</p>
+    <p class="micro">One email, Tuesday morning. Free. Unsubscribe in one click. <a href="#" data-sub="" style="color:var(--ink)">Or read it on Substack &rarr;</a></p>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="brand">
+        <a href="index.html" class="wm" aria-label="Solve for Tuesday, home"><span class="wm-s">solve</span><span class="wm-f">for tuesday</span></a>
+        <p class="tag">One solve a week. No cheerleading. No &ldquo;you got this.&rdquo; Just the move.</p>
+      </div>
+      <div class="foot-col">
+        <h3>Read</h3>
+        <a href="archive.html">This week</a>
+        <a href="#" data-sub="archive">Older Solves on Substack</a>
+        <a href="#" data-sub="subscribe" data-medium="footer">Get the email</a>
+      </div>
+      <div class="foot-col">
+        <h3>Solve</h3>
+        <a href="about.html">About</a>
+        <a href="rules.html">The rules</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="foot-col">
+        <h3>Fine print</h3>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="mailto:info@solvefortuesday.com">info@solvefortuesday.com</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Truth, then the move.</span>
+      <span>&copy; 2027 Solve for Tuesday. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<aside class="ticker" aria-label="Things that don't work">
+  <span class="ticker-tag">The Answer</span>
+  <div class="ticker-track-wrap">
+    <div class="ticker-track" aria-hidden="false">
+      <span class="ticker-item">Drink celery juice at 4am.</span>
+      <span class="ticker-item">Manifest your abs.</span>
+      <span class="ticker-item">Buy the $300 red light panel.</span>
+      <span class="ticker-item">Journal your dreams.</span>
+      <span class="ticker-item">Optimize your morning routine for 11 hours.</span>
+      <span class="ticker-item">Grind-set at 2am. Post about it.</span>
+      <span class="ticker-item">Grounding for 8 hours.</span>
+      <span class="ticker-item">Perineum sunning.</span>
+      <span class="ticker-item">Mouth-tape your way to wealth.</span>
+      <span class="ticker-item">Microdose your Tuesday.</span>
+      <span class="ticker-item">Supplement stack: 47 pills, before dawn.</span>
+      <span class="ticker-item">Replace sleep with discipline.</span>
+      <span class="ticker-item">Buy the course. Then the mastermind. Then the mentor.</span>
+      <span class="ticker-item">Build a second brain. Ignore the first one.</span>
+      <span class="ticker-item">Track 94 biomarkers. Feel nothing.</span>
+      <span class="ticker-item">Hustle until the ambulance.</span>
+      <span class="ticker-item" aria-hidden="true">Drink celery juice at 4am.</span>
+      <span class="ticker-item" aria-hidden="true">Manifest your abs.</span>
+      <span class="ticker-item" aria-hidden="true">Buy the $300 red light panel.</span>
+      <span class="ticker-item" aria-hidden="true">Journal your dreams.</span>
+      <span class="ticker-item" aria-hidden="true">Optimize your morning routine for 11 hours.</span>
+      <span class="ticker-item" aria-hidden="true">Grind-set at 2am. Post about it.</span>
+      <span class="ticker-item" aria-hidden="true">Grounding for 8 hours.</span>
+      <span class="ticker-item" aria-hidden="true">Perineum sunning.</span>
+      <span class="ticker-item" aria-hidden="true">Mouth-tape your way to wealth.</span>
+      <span class="ticker-item" aria-hidden="true">Microdose your Tuesday.</span>
+      <span class="ticker-item" aria-hidden="true">Supplement stack: 47 pills, before dawn.</span>
+      <span class="ticker-item" aria-hidden="true">Replace sleep with discipline.</span>
+      <span class="ticker-item" aria-hidden="true">Buy the course. Then the mastermind. Then the mentor.</span>
+      <span class="ticker-item" aria-hidden="true">Build a second brain. Ignore the first one.</span>
+      <span class="ticker-item" aria-hidden="true">Track 94 biomarkers. Feel nothing.</span>
+      <span class="ticker-item" aria-hidden="true">Hustle until the ambulance.</span>
+    </div>
+  </div>
+</aside>
+<script src="assets/posts.js"></script>
+<script src="assets/site.js"></script>
+<script>
+(function(){
+  var S = window.SFT, C = S.CATS, esc = S.esc;
+  var still = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // 01: flip cards. Front: the excuse. Back: that excuse's move from this week, word for word.
+  var order = ["movement","mind","fuel","recovery","habit"];
+  var week = S.all.filter(function(p){ return p.tue === S.currentTue; });
+  var box = document.getElementById("flips");
+  box.innerHTML = order.map(function(cat){
+    var c = C[cat], p = week.filter(function(x){ return x.cat === cat; })[0] || {};
+    return '<button type="button" class="flip" aria-pressed="false"><span class="fi">' +
+      '<span class="ff"><span class="fc">' + c.name + '</span><span class="fe">' + c.excuse + '</span><span class="fh">Used it? Flip it.</span></span>' +
+      '<span class="fb"><span class="fc">A simple Solve &middot; ' + esc(p.code||"") + '</span><span class="fm">' + esc(p.move||"") + '</span><span class="ft">' + esc(p.title||"") + '</span></span>' +
+      '</span></button>';
+  }).join("");
+  var flips = box.querySelectorAll(".flip"), score = document.getElementById("flipScore"), fcta = document.getElementById("flipCta");
+  flips.forEach(function(f){ f.addEventListener("click", function(){
+    var on = f.classList.toggle("on"); f.setAttribute("aria-pressed", on ? "true" : "false");
+    var n = box.querySelectorAll(".flip.on").length;
+    score.textContent = n === 0 ? "Nothing flipped yet. Liar." : n === 5 ? "All five. Same. Welcome." : n + " of 5. Every one comes with a move. Every Tuesday.";
+    fcta.hidden = n === 0;
+  }); });
+
+  // 02: the Solve builds as you scroll
+  var build = document.getElementById("build"), sbs = build.querySelectorAll(".sb");
+  function b(){
+    if(still){ sbs.forEach(function(x){ x.classList.add("in"); }); return; }
+    var r = build.getBoundingClientRect(), total = build.offsetHeight - window.innerHeight;
+    var p = Math.min(1, Math.max(0, -r.top / Math.max(1,total)));
+    var step = Math.floor(p * 3.6);
+    sbs.forEach(function(x){ x.classList.toggle("in", +x.dataset.s <= step); });
+  }
+  window.addEventListener("scroll", b, {passive:true}); window.addEventListener("resize", b); b();
+
+  // The headline types itself out
+  var ty = document.getElementById("typed"), full = ty.getAttribute("data-text");
+  if(!still && "IntersectionObserver" in window){
+    ty.textContent = "\u00a0";
+    var o = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ o.disconnect();
+      var i = 0; var iv = setInterval(function(){ i++; ty.textContent = full.slice(0,i); if(i >= full.length){ clearInterval(iv); ty.classList.add("done"); } }, 55);
+    } }); }, {threshold:.6});
+    setTimeout(function(){ o.observe(ty); }, 250);
+  }
+})();
+</script>
+</body>
+</html>
