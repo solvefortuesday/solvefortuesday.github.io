@@ -9,7 +9,8 @@
     mind:{name:"Mind",excuse:"Meetings ate my life",key:"back-to-back",pos:"center 25%"},
     fuel:{name:"Fuel",excuse:"Chained to a desk",key:"desk-all-day",pos:"center 30%"},
     recovery:{name:"Recovery",excuse:"Running on no sleep",key:"no-sleep",pos:"center 30%"},
-    habit:{name:"Habit",excuse:"Total dumpster fire",key:"chaos",pos:"center 15%"}
+    habit:{name:"Habit",excuse:"Total dumpster fire",key:"chaos",pos:"center 15%"},
+    "honest-truth":{name:"Honest Truth",excuse:"The sixth card",key:"honest-truth",pos:"center 20%"}
   };
   var TODAY = new Date().toLocaleDateString("en-CA",{timeZone:"America/Chicago"});
   // Proofing aid: add ?preview=2027-01-19 to any page to see the site as it will look that day.

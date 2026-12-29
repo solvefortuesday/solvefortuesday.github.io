@@ -158,7 +158,7 @@
   document.getElementById("weekMeta").innerHTML = "<b>" + week.length + " Solves</b><br>" + (live ? "out " : "drops ") + S.niceDate(S.currentTue);
   document.getElementById("weekCards").innerHTML = week.map(function(p){ var c = C[p.cat];
     return '<article class="card"><a class="card-link" href="' + S.postUrl(p) + '" target="_blank" rel="noopener" aria-label="Read ' + esc(p.title) + '"></a>' +
-      '<div class="card-photo"><img src="assets/img/' + p.cat + '.jpg" alt="" loading="lazy" style="object-position:' + c.pos + '"><span class="code">' + p.code + '</span><span class="doit">' + esc(p.doit) + '</span></div>' +
+      '<div class="card-photo"><img src="assets/img/' + (p.img || p.cat) + '.jpg" alt="" loading="lazy" style="object-position:' + c.pos + '"><span class="code">' + p.code + '</span><span class="doit">' + esc(p.doit) + '</span></div>' +
       '<div class="card-body"><div class="card-cat">' + c.name + ' &middot; ' + c.excuse + '</div><div class="card-title">' + esc(p.title) + '</div><div class="card-dek">' + esc(p.dek) + '</div></div></article>';
   }).join("") +
   '<article class="card older"><a class="card-link" href="' + S.SUBSTACK + '/archive" target="_blank" rel="noopener" aria-label="Older Solves on Substack"></a><div class="card-body">' +
