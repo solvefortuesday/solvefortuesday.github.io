@@ -1,5 +1,5 @@
 /* Every Solve. Add new weeks to the end. The homepage shows the latest week whose Tuesday has arrived; the archive shows them all.
-   Fields: code, tue (date it publishes), cat, title, dek (the opener, word for word), doit, slug (Substack web address), move, out. */
+   Fields: code, tue (date it publishes), cat, title, dek (the opener, word for word), doit, slug (Substack web address), move, out. Optional img overrides the category image filename. */
 window.SOLVES = [
  {
   "code": "TUE-001",
@@ -55,6 +55,18 @@ window.SOLVES = [
   "slug": "dont-start-over-start-smaller",
   "move": "Pick one habit. Cut it in half. Do the half every day this week.",
   "out": "Smaller isn’t quitting. It’s the only version that lasts."
+ },
+ {
+  "code": "HT-01",
+  "tue": "2027-01-05",
+  "cat": "honest-truth",
+  "img": "hero",
+  "title": "You Didn’t Fail January. January Failed You.",
+  "dek": "Your resolution is already dying. You can feel it. Don’t worry, we brought a little shovel.",
+  "doit": "30 DAYS",
+  "slug": "you-didnt-fail-january-january-failed-you",
+  "move": "Pick one lever: Movement, Mind, Fuel, Recovery or Habit. Pick one small thing inside it. Write it down. Do it for 30 days. Ignore everything else.",
+  "out": "January won’t. Tuesday might."
  },
  {
   "code": "TUE-006",
