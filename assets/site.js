@@ -34,7 +34,7 @@
     return u.toString();
   }
   // Before a post's Tuesday, its card sends readers to subscribe instead of a page that doesn't exist yet.
-  function postUrl(p){ return isLive(p) ? SUBSTACK + "/p/" + p.slug : subscribeUrl("card"); }
+  function postUrl(p){ if(isLive(p)) return SUBSTACK + "/p/" + p.slug; return p.tue === TODAY ? "not-yet.html" : subscribeUrl("card"); }
   function niceDate(iso){
     var d = new Date(iso+"T12:00:00");
     return d.toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}).replace(",","");
