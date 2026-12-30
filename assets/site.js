@@ -16,6 +16,8 @@
   // Proofing aid: add ?preview=2027-01-19 to any page to see the site as it will look that day.
   var pv = (location.search.match(/[?&]preview=(\d{4}-\d{2}-\d{2})/) || [])[1];
   if(pv) TODAY = pv;
+  // Posts publish 4 a.m. Central; links go live at the same moment, not midnight.
+  var HOUR = pv ? 12 : Number(new Date().toLocaleString("en-US",{timeZone:"America/Chicago",hour:"numeric",hour12:false})) % 24;
   var all = window.SOLVES || [];
   var tuesdays = all.map(function(p){return p.tue;}).filter(function(v,i,a){return a.indexOf(v)===i;}).sort();
   // The week on show: the latest Tuesday that has arrived. Before launch, week 1.
@@ -23,7 +25,7 @@
   tuesdays.forEach(function(t){ if(t<=TODAY) currentTue=t; });
 
   function esc(t){ return String(t).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
-  function isLive(p){ return p.tue <= TODAY; }
+  function isLive(p){ return p.tue < TODAY || (p.tue === TODAY && HOUR >= 4); }
   function subscribeUrl(medium, tag){
     var u = new URL(SUBSTACK + "/subscribe");
     u.searchParams.set("utm_source","website");
